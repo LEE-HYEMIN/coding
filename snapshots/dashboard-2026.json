@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T05:48:28.427Z",
-  "generatedAtKst": "2026. 12. 13. PM 2:48:28",
+  "generatedAt": "2026-12-14T05:25:52.520Z",
+  "generatedAtKst": "2026. 12. 14. PM 2:25:52",
   "selectedYear": 2026,
   "availableYears": [
     2026,
@@ -13,7 +13,7 @@
     "url": "https://www.moel.go.kr/news/enews/report/enewsList.do"
   },
   "totalCount": 14,
-  "yearlyReleaseCount": 253,
+  "yearlyReleaseCount": 255,
   "scannedYearRows": 50,
   "items": [
     {
@@ -32,10 +32,10 @@
     },
     {
       "department": "산재예방지원과",
-      "newsSeq": "20386",
-      "title": "중앙-지방정부가 함께한 지역 중대재해 예방 1년, 현장의 경험을 나누다",
-      "publishedAt": "2026.12.10",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20386"
+      "newsSeq": "20395",
+      "title": "위험성평가의 길잡이, 사업장 안내서 배포",
+      "publishedAt": "2026.12.13",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20395"
     },
     {
       "department": "안전보건격차개선과",
@@ -74,10 +74,10 @@
     },
     {
       "department": "안전보건감독기획과",
-      "newsSeq": "20379",
-      "title": "(참고) 1,848번의 발걸음이 만든 변화, 서울 학교 건설현장 10개월째 중대재해 ‘제로’",
-      "publishedAt": "2026.12.09",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20379"
+      "newsSeq": "20403",
+      "title": "HD현대중공업 특별감독 등 결과 발표",
+      "publishedAt": "2026.12.14",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20403"
     },
     {
       "department": "중대산업재해수사과",
@@ -147,7 +147,7 @@
         },
         {
           "department": "산재예방지원과",
-          "count": 15
+          "count": 16
         },
         {
           "department": "안전보건격차개선과",
@@ -185,7 +185,7 @@
       "departments": [
         {
           "department": "안전보건감독기획과",
-          "count": 68
+          "count": 69
         },
         {
           "department": "중대산업재해수사과",
@@ -228,7 +228,7 @@
     },
     {
       "department": "산재예방지원과",
-      "count": 15
+      "count": 16
     },
     {
       "department": "안전보건격차개선과",
@@ -252,7 +252,7 @@
     },
     {
       "department": "안전보건감독기획과",
-      "count": 68
+      "count": 69
     },
     {
       "department": "중대산업재해수사과",
@@ -711,6 +711,18 @@
       }
     ],
     "산재예방지원과": [
+      {
+        "newsSeq": "20395",
+        "title": "위험성평가의 길잡이, 사업장 안내서 배포",
+        "publishedAt": "2026.12.13",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20395",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261201438&bbs_seq=20395&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261201438&bbs_seq=20395&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261213_보도자료_2027 제도 개편을 반영한 위험성평가 안내서 배포.pdf",
+        "coDepartments": [
+          "산재예방지원과"
+        ]
+      },
       {
         "newsSeq": "20386",
         "title": "중앙-지방정부가 함께한 지역 중대재해 예방 1년, 현장의 경험을 나누다",
@@ -1724,6 +1736,18 @@
       }
     ],
     "안전보건감독기획과": [
+      {
+        "newsSeq": "20403",
+        "title": "HD현대중공업 특별감독 등 결과 발표",
+        "publishedAt": "2026.12.14",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20403",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261201517&bbs_seq=20403&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261201517&bbs_seq=20403&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261214_보도자료_HD현대중공업 특별감독 등 결과 발표.pdf",
+        "coDepartments": [
+          "안전보건감독기획과"
+        ]
+      },
       {
         "newsSeq": "20379",
         "title": "(참고) 1,848번의 발걸음이 만든 변화, 서울 학교 건설현장 10개월째 중대재해 ‘제로’",
