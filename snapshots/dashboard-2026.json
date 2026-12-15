@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T05:25:52.520Z",
-  "generatedAtKst": "2026. 12. 14. PM 2:25:52",
+  "generatedAt": "2026-12-15T11:49:15.187Z",
+  "generatedAtKst": "2026. 12. 15. PM 8:49:15",
   "selectedYear": 2026,
   "availableYears": [
     2026,
@@ -13,7 +13,7 @@
     "url": "https://www.moel.go.kr/news/enews/report/enewsList.do"
   },
   "totalCount": 14,
-  "yearlyReleaseCount": 255,
+  "yearlyReleaseCount": 256,
   "scannedYearRows": 50,
   "items": [
     {
@@ -32,10 +32,10 @@
     },
     {
       "department": "산재예방지원과",
-      "newsSeq": "20395",
-      "title": "위험성평가의 길잡이, 사업장 안내서 배포",
-      "publishedAt": "2026.12.13",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20395"
+      "newsSeq": "20411",
+      "title": "산재예방 사각지대 해소, 지역과 함께 한 걸음 더 나아갑니다",
+      "publishedAt": "2026.12.15",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20411"
     },
     {
       "department": "안전보건격차개선과",
@@ -147,7 +147,7 @@
         },
         {
           "department": "산재예방지원과",
-          "count": 16
+          "count": 17
         },
         {
           "department": "안전보건격차개선과",
@@ -228,7 +228,7 @@
     },
     {
       "department": "산재예방지원과",
-      "count": 16
+      "count": 17
     },
     {
       "department": "안전보건격차개선과",
@@ -711,6 +711,18 @@
       }
     ],
     "산재예방지원과": [
+      {
+        "newsSeq": "20411",
+        "title": "산재예방 사각지대 해소, 지역과 함께 한 걸음 더 나아갑니다",
+        "publishedAt": "2026.12.15",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20411",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261201589&bbs_seq=20411&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261201589&bbs_seq=20411&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261215_보도자료_'27년 지역 중대재해 예방 사각지대 해소 사업 공모 접수.pdf",
+        "coDepartments": [
+          "산재예방지원과"
+        ]
+      },
       {
         "newsSeq": "20395",
         "title": "위험성평가의 길잡이, 사업장 안내서 배포",
