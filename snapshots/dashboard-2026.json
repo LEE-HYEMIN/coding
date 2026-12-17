@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T22:29:36.499Z",
-  "generatedAtKst": "2026. 12. 17. AM 7:29:36",
+  "generatedAt": "2026-12-17T19:30:29.497Z",
+  "generatedAtKst": "2026. 12. 18. AM 4:30:29",
   "selectedYear": 2026,
   "availableYears": [
     2026,
@@ -13,7 +13,7 @@
     "url": "https://www.moel.go.kr/news/enews/report/enewsList.do"
   },
   "totalCount": 14,
-  "yearlyReleaseCount": 256,
+  "yearlyReleaseCount": 257,
   "scannedYearRows": 50,
   "items": [
     {
@@ -95,10 +95,10 @@
     },
     {
       "department": "화학사고예방조사과",
-      "newsSeq": "20110",
-      "title": "“화재·폭발, 예방이 가장 강한 안전조치” 겨울철 앞두고 화재·폭발 집중점검",
-      "publishedAt": "2026.10.18",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20110"
+      "newsSeq": "20436",
+      "title": "고용노동부, 반도체 기업에 “초미세 공정만큼 빈틈없는 안전관리” 당부",
+      "publishedAt": "2026.12.17",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20436"
     },
     {
       "department": "로드맵이행총괄팀",
@@ -197,7 +197,7 @@
         },
         {
           "department": "화학사고예방조사과",
-          "count": 19
+          "count": 20
         }
       ]
     },
@@ -264,7 +264,7 @@
     },
     {
       "department": "화학사고예방조사과",
-      "count": 19
+      "count": 20
     },
     {
       "department": "로드맵이행총괄팀",
@@ -3237,6 +3237,18 @@
       }
     ],
     "화학사고예방조사과": [
+      {
+        "newsSeq": "20436",
+        "title": "고용노동부, 반도체 기업에 “초미세 공정만큼 빈틈없는 안전관리” 당부",
+        "publishedAt": "2026.12.17",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20436",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261201866&bbs_seq=20436&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261201866&bbs_seq=20436&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261217_보도자료_반도체 제조업 안전보건 임원 간담회 개최.pdf",
+        "coDepartments": [
+          "화학사고예방조사과"
+        ]
+      },
       {
         "newsSeq": "20110",
         "title": "“화재·폭발, 예방이 가장 강한 안전조치” 겨울철 앞두고 화재·폭발 집중점검",
