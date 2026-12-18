@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T19:30:29.497Z",
-  "generatedAtKst": "2026. 12. 18. AM 4:30:29",
+  "generatedAt": "2026-12-18T19:28:10.734Z",
+  "generatedAtKst": "2026. 12. 19. AM 4:28:10",
   "selectedYear": 2026,
   "availableYears": [
     2026,
@@ -13,7 +13,7 @@
     "url": "https://www.moel.go.kr/news/enews/report/enewsList.do"
   },
   "totalCount": 14,
-  "yearlyReleaseCount": 257,
+  "yearlyReleaseCount": 260,
   "scannedYearRows": 50,
   "items": [
     {
@@ -74,17 +74,17 @@
     },
     {
       "department": "안전보건감독기획과",
-      "newsSeq": "20403",
-      "title": "HD현대중공업 특별감독 등 결과 발표",
-      "publishedAt": "2026.12.14",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20403"
+      "newsSeq": "20443",
+      "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
+      "publishedAt": "2026.12.18",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20443"
     },
     {
       "department": "중대산업재해수사과",
-      "newsSeq": "20212",
-      "title": "(참고) 노동부 장관, 산업안전 대응 강화를 위한 긴급 기관장 회의 개최",
-      "publishedAt": "2026.11.07",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20212"
+      "newsSeq": "20443",
+      "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
+      "publishedAt": "2026.12.18",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20443"
     },
     {
       "department": "건설산재예방감독과",
@@ -95,10 +95,10 @@
     },
     {
       "department": "화학사고예방조사과",
-      "newsSeq": "20436",
-      "title": "고용노동부, 반도체 기업에 “초미세 공정만큼 빈틈없는 안전관리” 당부",
-      "publishedAt": "2026.12.17",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20436"
+      "newsSeq": "20443",
+      "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
+      "publishedAt": "2026.12.18",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20443"
     },
     {
       "department": "로드맵이행총괄팀",
@@ -185,11 +185,11 @@
       "departments": [
         {
           "department": "안전보건감독기획과",
-          "count": 69
+          "count": 70
         },
         {
           "department": "중대산업재해수사과",
-          "count": 22
+          "count": 23
         },
         {
           "department": "건설산재예방감독과",
@@ -197,7 +197,7 @@
         },
         {
           "department": "화학사고예방조사과",
-          "count": 20
+          "count": 21
         }
       ]
     },
@@ -252,11 +252,11 @@
     },
     {
       "department": "안전보건감독기획과",
-      "count": 69
+      "count": 70
     },
     {
       "department": "중대산업재해수사과",
-      "count": 22
+      "count": 23
     },
     {
       "department": "건설산재예방감독과",
@@ -264,7 +264,7 @@
     },
     {
       "department": "화학사고예방조사과",
-      "count": 20
+      "count": 21
     },
     {
       "department": "로드맵이행총괄팀",
@@ -1749,6 +1749,20 @@
     ],
     "안전보건감독기획과": [
       {
+        "newsSeq": "20443",
+        "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
+        "publishedAt": "2026.12.18",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20443",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261202335&bbs_seq=20443&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261202335&bbs_seq=20443&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261218_보도참고_평택_물류창고_선반_무너짐_사고.pdf",
+        "coDepartments": [
+          "중대산업재해수사과",
+          "화학사고예방조사과",
+          "안전보건감독기획과"
+        ]
+      },
+      {
         "newsSeq": "20403",
         "title": "HD현대중공업 특별감독 등 결과 발표",
         "publishedAt": "2026.12.14",
@@ -2642,6 +2656,20 @@
     ],
     "중대산업재해수사과": [
       {
+        "newsSeq": "20443",
+        "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
+        "publishedAt": "2026.12.18",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20443",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261202335&bbs_seq=20443&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261202335&bbs_seq=20443&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261218_보도참고_평택_물류창고_선반_무너짐_사고.pdf",
+        "coDepartments": [
+          "중대산업재해수사과",
+          "화학사고예방조사과",
+          "안전보건감독기획과"
+        ]
+      },
+      {
         "newsSeq": "20212",
         "title": "(참고) 노동부 장관, 산업안전 대응 강화를 위한 긴급 기관장 회의 개최",
         "publishedAt": "2026.11.07",
@@ -3237,6 +3265,20 @@
       }
     ],
     "화학사고예방조사과": [
+      {
+        "newsSeq": "20443",
+        "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
+        "publishedAt": "2026.12.18",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20443",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261202335&bbs_seq=20443&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261202335&bbs_seq=20443&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261218_보도참고_평택_물류창고_선반_무너짐_사고.pdf",
+        "coDepartments": [
+          "중대산업재해수사과",
+          "화학사고예방조사과",
+          "안전보건감독기획과"
+        ]
+      },
       {
         "newsSeq": "20436",
         "title": "고용노동부, 반도체 기업에 “초미세 공정만큼 빈틈없는 안전관리” 당부",
