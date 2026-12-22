@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T22:21:53.633Z",
-  "generatedAtKst": "2026. 12. 22. AM 7:21:53",
+  "generatedAt": "2026-12-22T20:40:36.899Z",
+  "generatedAtKst": "2026. 12. 23. AM 5:40:36",
   "selectedYear": 2026,
   "availableYears": [
     2026,
@@ -13,7 +13,7 @@
     "url": "https://www.moel.go.kr/news/enews/report/enewsList.do"
   },
   "totalCount": 14,
-  "yearlyReleaseCount": 260,
+  "yearlyReleaseCount": 261,
   "scannedYearRows": 50,
   "items": [
     {
@@ -81,10 +81,10 @@
     },
     {
       "department": "중대산업재해수사과",
-      "newsSeq": "20443",
-      "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
-      "publishedAt": "2026.12.18",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20443"
+      "newsSeq": "20454",
+      "title": "「2026 중대재해 사고백서」 발간",
+      "publishedAt": "2026.12.22",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20454"
     },
     {
       "department": "건설산재예방감독과",
@@ -189,7 +189,7 @@
         },
         {
           "department": "중대산업재해수사과",
-          "count": 23
+          "count": 24
         },
         {
           "department": "건설산재예방감독과",
@@ -256,7 +256,7 @@
     },
     {
       "department": "중대산업재해수사과",
-      "count": 23
+      "count": 24
     },
     {
       "department": "건설산재예방감독과",
@@ -2655,6 +2655,18 @@
       }
     ],
     "중대산업재해수사과": [
+      {
+        "newsSeq": "20454",
+        "title": "「2026 중대재해 사고백서」 발간",
+        "publishedAt": "2026.12.22",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20454",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261202521&bbs_seq=20454&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261202521&bbs_seq=20454&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261221_보도자료_2026 중대재해 사고백서 발간.pdf",
+        "coDepartments": [
+          "중대산업재해수사과"
+        ]
+      },
       {
         "newsSeq": "20443",
         "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
