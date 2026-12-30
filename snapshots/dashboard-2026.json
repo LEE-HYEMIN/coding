@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T19:16:07.923Z",
-  "generatedAtKst": "2026. 12. 27. AM 4:16:07",
+  "generatedAt": "2026-12-30T23:46:17.016Z",
+  "generatedAtKst": "2026. 12. 31. AM 8:46:17",
   "selectedYear": 2026,
   "availableYears": [
     2026,
@@ -13,36 +13,36 @@
     "url": "https://www.moel.go.kr/news/enews/report/enewsList.do"
   },
   "totalCount": 14,
-  "yearlyReleaseCount": 262,
+  "yearlyReleaseCount": 272,
   "scannedYearRows": 50,
   "items": [
     {
       "department": "산업안전정책과",
-      "newsSeq": "20291",
-      "title": "고용노동부, 한국경영자총협회와 공동으로 안전보건 현황 공시가이드(안) 설명회 개최",
-      "publishedAt": "2026.11.23",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20291"
+      "newsSeq": "20490",
+      "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+      "publishedAt": "2026.12.29",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490"
     },
     {
       "department": "산업안전기준과",
-      "newsSeq": "20274",
-      "title": "(참고) 고소작업대 과부하방지장치(AML) ‘위법 개조’ A제조업체 적발(익산지청)",
-      "publishedAt": "2026.11.19",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20274"
+      "newsSeq": "20485",
+      "title": "산업부·노동부, 국제표준에 앞서 「휴머노이드 로봇 안전가이드」 선제 마련",
+      "publishedAt": "2026.12.29",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20485"
     },
     {
       "department": "산재예방지원과",
-      "newsSeq": "20411",
-      "title": "산재예방 사각지대 해소, 지역과 함께 한 걸음 더 나아갑니다",
-      "publishedAt": "2026.12.15",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20411"
+      "newsSeq": "20474",
+      "title": "이제는 사업장 안전을 위해 위험성평가를 반드시 실시해야 합니다.",
+      "publishedAt": "2026.12.27",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20474"
     },
     {
       "department": "안전보건격차개선과",
-      "newsSeq": "20189",
-      "title": "(참고) 산업안전보건본부장, 대불산단 불시점검",
-      "publishedAt": "2026.11.03",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20189"
+      "newsSeq": "20490",
+      "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+      "publishedAt": "2026.12.29",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490"
     },
     {
       "department": "산업보건정책과",
@@ -53,31 +53,31 @@
     },
     {
       "department": "산재보상정책과",
-      "newsSeq": "19983",
-      "title": "김영훈 장관, 추석 연휴 앞두고 산재병원 위문 방문",
-      "publishedAt": "2026.09.21",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19983"
+      "newsSeq": "20490",
+      "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+      "publishedAt": "2026.12.29",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490"
     },
     {
       "department": "노무제공자안전보호과",
-      "newsSeq": "19391",
-      "title": "정부 - 8대 배달 플랫폼사, 안전한 배달 문화를 함께 만들어갑니다.",
-      "publishedAt": "2026.05.15",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19391"
+      "newsSeq": "20490",
+      "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+      "publishedAt": "2026.12.29",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490"
     },
     {
       "department": "직업건강증진팀",
-      "newsSeq": "20379",
-      "title": "(참고) 1,848번의 발걸음이 만든 변화, 서울 학교 건설현장 10개월째 중대재해 ‘제로’",
-      "publishedAt": "2026.12.09",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20379"
+      "newsSeq": "20498",
+      "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+      "publishedAt": "2026.12.30",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20498"
     },
     {
       "department": "안전보건감독기획과",
-      "newsSeq": "20464",
-      "title": "국민의 눈으로 중대재해를 예방합니다 “안전일터 포상금” 세부 기준 담은 고시 제정안 행정예고",
-      "publishedAt": "2026.12.23",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20464"
+      "newsSeq": "20477",
+      "title": "제조업 「6+1 핵심 위험요인」 집중 감독",
+      "publishedAt": "2026.12.28",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20477"
     },
     {
       "department": "중대산업재해수사과",
@@ -95,10 +95,10 @@
     },
     {
       "department": "화학사고예방조사과",
-      "newsSeq": "20443",
-      "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
-      "publishedAt": "2026.12.18",
-      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20443"
+      "newsSeq": "20476",
+      "title": "2026년 4분기 신규화학물질 65종 유해성·위험성 공표",
+      "publishedAt": "2026.12.28",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20476"
     },
     {
       "department": "로드맵이행총괄팀",
@@ -139,19 +139,19 @@
       "departments": [
         {
           "department": "산업안전정책과",
-          "count": 16
+          "count": 17
         },
         {
           "department": "산업안전기준과",
-          "count": 17
+          "count": 18
         },
         {
           "department": "산재예방지원과",
-          "count": 17
+          "count": 19
         },
         {
           "department": "안전보건격차개선과",
-          "count": 6
+          "count": 7
         }
       ]
     },
@@ -166,15 +166,15 @@
         },
         {
           "department": "산재보상정책과",
-          "count": 11
+          "count": 12
         },
         {
           "department": "노무제공자안전보호과",
-          "count": 3
+          "count": 4
         },
         {
           "department": "직업건강증진팀",
-          "count": 30
+          "count": 31
         }
       ]
     },
@@ -185,7 +185,7 @@
       "departments": [
         {
           "department": "안전보건감독기획과",
-          "count": 71
+          "count": 72
         },
         {
           "department": "중대산업재해수사과",
@@ -197,7 +197,7 @@
         },
         {
           "department": "화학사고예방조사과",
-          "count": 21
+          "count": 22
         }
       ]
     },
@@ -220,19 +220,19 @@
   "departmentStats": [
     {
       "department": "산업안전정책과",
-      "count": 16
+      "count": 17
     },
     {
       "department": "산업안전기준과",
-      "count": 17
+      "count": 18
     },
     {
       "department": "산재예방지원과",
-      "count": 17
+      "count": 19
     },
     {
       "department": "안전보건격차개선과",
-      "count": 6
+      "count": 7
     },
     {
       "department": "산업보건정책과",
@@ -240,19 +240,19 @@
     },
     {
       "department": "산재보상정책과",
-      "count": 11
+      "count": 12
     },
     {
       "department": "노무제공자안전보호과",
-      "count": 3
+      "count": 4
     },
     {
       "department": "직업건강증진팀",
-      "count": 30
+      "count": 31
     },
     {
       "department": "안전보건감독기획과",
-      "count": 71
+      "count": 72
     },
     {
       "department": "중대산업재해수사과",
@@ -264,7 +264,7 @@
     },
     {
       "department": "화학사고예방조사과",
-      "count": 21
+      "count": 22
     },
     {
       "department": "로드맵이행총괄팀",
@@ -277,6 +277,22 @@
   ],
   "departmentReleases": {
     "산업안전정책과": [
+      {
+        "newsSeq": "20490",
+        "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+        "publishedAt": "2026.12.29",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261229_보도자료_고용보험법 시행령 등 고용노동부 소관 시행령안 6건 국무회의 심의·.pdf",
+        "coDepartments": [
+          "산업안전정책과",
+          "안전보건격차개선과",
+          "노무제공자안전보호과",
+          "산재예방지원과",
+          "산재보상정책과"
+        ]
+      },
       {
         "newsSeq": "20291",
         "title": "고용노동부, 한국경영자총협회와 공동으로 안전보건 현황 공시가이드(안) 설명회 개최",
@@ -490,6 +506,18 @@
       }
     ],
     "산업안전기준과": [
+      {
+        "newsSeq": "20485",
+        "title": "산업부·노동부, 국제표준에 앞서 「휴머노이드 로봇 안전가이드」 선제 마련",
+        "publishedAt": "2026.12.29",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20485",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261203050&bbs_seq=20485&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261203050&bbs_seq=20485&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261229_보도자료_「휴머노이드 로봇 안전가이드」 마련배포(관계부처합동).pdf",
+        "coDepartments": [
+          "산업안전기준과"
+        ]
+      },
       {
         "newsSeq": "20274",
         "title": "(참고) 고소작업대 과부하방지장치(AML) ‘위법 개조’ A제조업체 적발(익산지청)",
@@ -712,6 +740,34 @@
     ],
     "산재예방지원과": [
       {
+        "newsSeq": "20474",
+        "title": "이제는 사업장 안전을 위해 위험성평가를 반드시 실시해야 합니다.",
+        "publishedAt": "2026.12.27",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20474",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261202905&bbs_seq=20474&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261202905&bbs_seq=20474&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261227_보도자료_50인 이상 사업장 대상 위험성평가 과태료 부과 안내.pdf",
+        "coDepartments": [
+          "산재예방지원과"
+        ]
+      },
+      {
+        "newsSeq": "20490",
+        "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+        "publishedAt": "2026.12.29",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261229_보도자료_고용보험법 시행령 등 고용노동부 소관 시행령안 6건 국무회의 심의·.pdf",
+        "coDepartments": [
+          "산업안전정책과",
+          "안전보건격차개선과",
+          "노무제공자안전보호과",
+          "산재예방지원과",
+          "산재보상정책과"
+        ]
+      },
+      {
         "newsSeq": "20411",
         "title": "산재예방 사각지대 해소, 지역과 함께 한 걸음 더 나아갑니다",
         "publishedAt": "2026.12.15",
@@ -927,6 +983,22 @@
       }
     ],
     "안전보건격차개선과": [
+      {
+        "newsSeq": "20490",
+        "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+        "publishedAt": "2026.12.29",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261229_보도자료_고용보험법 시행령 등 고용노동부 소관 시행령안 6건 국무회의 심의·.pdf",
+        "coDepartments": [
+          "산업안전정책과",
+          "안전보건격차개선과",
+          "노무제공자안전보호과",
+          "산재예방지원과",
+          "산재보상정책과"
+        ]
+      },
       {
         "newsSeq": "20189",
         "title": "(참고) 산업안전보건본부장, 대불산단 불시점검",
@@ -1174,6 +1246,22 @@
     ],
     "산재보상정책과": [
       {
+        "newsSeq": "20490",
+        "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+        "publishedAt": "2026.12.29",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261229_보도자료_고용보험법 시행령 등 고용노동부 소관 시행령안 6건 국무회의 심의·.pdf",
+        "coDepartments": [
+          "산업안전정책과",
+          "안전보건격차개선과",
+          "노무제공자안전보호과",
+          "산재예방지원과",
+          "산재보상정책과"
+        ]
+      },
+      {
         "newsSeq": "19983",
         "title": "김영훈 장관, 추석 연휴 앞두고 산재병원 위문 방문",
         "publishedAt": "2026.09.21",
@@ -1321,6 +1409,22 @@
     ],
     "노무제공자안전보호과": [
       {
+        "newsSeq": "20490",
+        "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+        "publishedAt": "2026.12.29",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261203187&bbs_seq=20490&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261229_보도자료_고용보험법 시행령 등 고용노동부 소관 시행령안 6건 국무회의 심의·.pdf",
+        "coDepartments": [
+          "산업안전정책과",
+          "안전보건격차개선과",
+          "노무제공자안전보호과",
+          "산재예방지원과",
+          "산재보상정책과"
+        ]
+      },
+      {
         "newsSeq": "19391",
         "title": "정부 - 8대 배달 플랫폼사, 안전한 배달 문화를 함께 만들어갑니다.",
         "publishedAt": "2026.05.15",
@@ -1361,6 +1465,18 @@
       }
     ],
     "직업건강증진팀": [
+      {
+        "newsSeq": "20498",
+        "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+        "publishedAt": "2026.12.30",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20498",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261203375&bbs_seq=20498&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261203375&bbs_seq=20498&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261230_보도자료_공공분야 AI에이전트 전화상담 긴급가이드라인 마련(관계부처합동).pdf",
+        "coDepartments": [
+          "직업건강증진팀"
+        ]
+      },
       {
         "newsSeq": "20379",
         "title": "(참고) 1,848번의 발걸음이 만든 변화, 서울 학교 건설현장 10개월째 중대재해 ‘제로’",
@@ -1748,6 +1864,18 @@
       }
     ],
     "안전보건감독기획과": [
+      {
+        "newsSeq": "20477",
+        "title": "제조업 「6+1 핵심 위험요인」 집중 감독",
+        "publishedAt": "2026.12.28",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20477",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261202916&bbs_seq=20477&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261202916&bbs_seq=20477&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261228_보도자료_’27년 1월 현장 집중점검 주간 운영.pdf",
+        "coDepartments": [
+          "안전보건감독기획과"
+        ]
+      },
       {
         "newsSeq": "20464",
         "title": "국민의 눈으로 중대재해를 예방합니다 “안전일터 포상금” 세부 기준 담은 고시 제정안 행정예고",
@@ -3289,6 +3417,18 @@
       }
     ],
     "화학사고예방조사과": [
+      {
+        "newsSeq": "20476",
+        "title": "2026년 4분기 신규화학물질 65종 유해성·위험성 공표",
+        "publishedAt": "2026.12.28",
+        "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20476",
+        "previewUrl": "https://www.moel.go.kr/common/filePreview.do?file_seq=20261202913&bbs_seq=20476&bbs_id=12",
+        "downloadUrl": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261202913&bbs_seq=20476&bbs_id=12&file_ext=pdf",
+        "viewerFileName": "261228_보도자료_신규화학물질의_명칭,_유해성·위험성_공표_등.pdf",
+        "coDepartments": [
+          "화학사고예방조사과"
+        ]
+      },
       {
         "newsSeq": "20443",
         "title": "(참고) 노동부장관, 평택 물류창고 선반 무너짐 사고 관련 사고수습·대응 철저 지시",
