@@ -1,0 +1,198 @@
+{
+  "generatedAt": "2026-12-31T21:11:00.701Z",
+  "generatedAtKst": "2027. 1. 1. AM 6:11:00",
+  "selectedYear": 2027,
+  "availableYears": [
+    2027
+  ],
+  "source": {
+    "name": "고용노동부 보도자료",
+    "url": "https://www.moel.go.kr/news/enews/report/enewsList.do"
+  },
+  "totalCount": 0,
+  "yearlyReleaseCount": 0,
+  "scannedYearRows": 0,
+  "items": [],
+  "officialDepartments": [
+    "산업안전정책과",
+    "산업안전기준과",
+    "산재예방지원과",
+    "안전보건격차개선과",
+    "산업보건정책과",
+    "산재보상정책과",
+    "노무제공자안전보호과",
+    "직업건강증진팀",
+    "안전보건감독기획과",
+    "중대산업재해수사과",
+    "건설산재예방감독과",
+    "화학사고예방조사과",
+    "로드맵이행총괄팀",
+    "안전문화협력팀"
+  ],
+  "organizationGroups": [
+    {
+      "id": "산업안전보건정책실::산업안전예방정책관",
+      "topUnit": "산업안전보건정책실",
+      "subUnit": "산업안전예방정책관",
+      "departments": [
+        {
+          "department": "산업안전정책과",
+          "count": 0
+        },
+        {
+          "department": "산업안전기준과",
+          "count": 0
+        },
+        {
+          "department": "산재예방지원과",
+          "count": 0
+        },
+        {
+          "department": "안전보건격차개선과",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "산업안전보건정책실::산업보건보상정책관",
+      "topUnit": "산업안전보건정책실",
+      "subUnit": "산업보건보상정책관",
+      "departments": [
+        {
+          "department": "산업보건정책과",
+          "count": 0
+        },
+        {
+          "department": "산재보상정책과",
+          "count": 0
+        },
+        {
+          "department": "노무제공자안전보호과",
+          "count": 0
+        },
+        {
+          "department": "직업건강증진팀",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "안전보건감독국::direct",
+      "topUnit": "안전보건감독국",
+      "subUnit": "",
+      "departments": [
+        {
+          "department": "안전보건감독기획과",
+          "count": 0
+        },
+        {
+          "department": "중대산업재해수사과",
+          "count": 0
+        },
+        {
+          "department": "건설산재예방감독과",
+          "count": 0
+        },
+        {
+          "department": "화학사고예방조사과",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "안전보건감독국::중대재해감축로드맵 이행추진단",
+      "topUnit": "안전보건감독국",
+      "subUnit": "중대재해감축로드맵 이행추진단",
+      "departments": [
+        {
+          "department": "로드맵이행총괄팀",
+          "count": 0
+        },
+        {
+          "department": "안전문화협력팀",
+          "count": 0
+        }
+      ]
+    }
+  ],
+  "departmentStats": [
+    {
+      "department": "산업안전정책과",
+      "count": 0
+    },
+    {
+      "department": "산업안전기준과",
+      "count": 0
+    },
+    {
+      "department": "산재예방지원과",
+      "count": 0
+    },
+    {
+      "department": "안전보건격차개선과",
+      "count": 0
+    },
+    {
+      "department": "산업보건정책과",
+      "count": 0
+    },
+    {
+      "department": "산재보상정책과",
+      "count": 0
+    },
+    {
+      "department": "노무제공자안전보호과",
+      "count": 0
+    },
+    {
+      "department": "직업건강증진팀",
+      "count": 0
+    },
+    {
+      "department": "안전보건감독기획과",
+      "count": 0
+    },
+    {
+      "department": "중대산업재해수사과",
+      "count": 0
+    },
+    {
+      "department": "건설산재예방감독과",
+      "count": 0
+    },
+    {
+      "department": "화학사고예방조사과",
+      "count": 0
+    },
+    {
+      "department": "로드맵이행총괄팀",
+      "count": 0
+    },
+    {
+      "department": "안전문화협력팀",
+      "count": 0
+    }
+  ],
+  "departmentReleases": {
+    "산업안전정책과": [],
+    "산업안전기준과": [],
+    "산재예방지원과": [],
+    "안전보건격차개선과": [],
+    "산업보건정책과": [],
+    "산재보상정책과": [],
+    "노무제공자안전보호과": [],
+    "직업건강증진팀": [],
+    "안전보건감독기획과": [],
+    "중대산업재해수사과": [],
+    "건설산재예방감독과": [],
+    "화학사고예방조사과": [],
+    "로드맵이행총괄팀": [],
+    "안전문화협력팀": []
+  },
+  "notes": [
+    "보도자료는 고용노동부 공식 보도자료 목록에서 수집합니다.",
+    "조직 기준은 기관소개 > 조직안내 > 본부 > 산업안전보건본부 구조를 사용합니다.",
+    "보도자료가 여러 과에서 공동 작성된 경우, 해당 보도자료를 관련 모든 과에 반영합니다.",
+    "최근 3년 간 과별 보도자료 건수와 목록(발행일/제목)을 제공합니다."
+  ]
+}
